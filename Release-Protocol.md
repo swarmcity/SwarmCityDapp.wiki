@@ -1,4 +1,3 @@
-# Release Protocol
 
 ### Enter Testing Phase
 1. Once all issues are completed we ask System Admin to make a tagged release.

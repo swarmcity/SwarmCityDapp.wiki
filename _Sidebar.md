@@ -9,7 +9,7 @@
 * [Routing Table](https://github.com/swarmcity/swarmcitysite/wiki/Routing-Table)
 * [Smart Contracts](https://github.com/swarmcity/swarmcitysite/wiki/Smart-Contracts)
 * [Roadmap](https://github.com/swarmcity/swarmcitysite/wiki/Roadmap)
-* [Release Schedule](https://github.com/swarmcity/SwarmCitySite/wiki/Release-Protocol)
+* [Release Protocol](https://github.com/swarmcity/SwarmCitySite/wiki/Release-Protocol)
 
 # Infrastructure
 * [Parity Synchronization](https://github.com/swarmcity/swarmcitysite/wiki/Parity-Synchronization)

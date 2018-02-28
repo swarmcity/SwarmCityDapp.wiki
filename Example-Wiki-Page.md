@@ -42,4 +42,4 @@ Flow Chart: link to the wiki page with the flow chart
 . write out the objects or arrays including expected naming
 
 ### Contract Interaction (not all pages will need this)
-. name and address of the contract to call, what function to call, what arguments to pass 
+. name and address of the contract to call, what function to call, what arguments to pass, what data to expect back

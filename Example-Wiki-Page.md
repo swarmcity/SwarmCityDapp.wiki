@@ -39,7 +39,7 @@ Flow Chart: link to the wiki page with the flow chart
 . link to the spec or detail what data will be sent and is expected back
 
 ### Data Structure (not all pages will need this)
-. write out the objects or arrays including expected naming
+. write out the objects or arrays including expected naming including the subscription and response names
 
 ### Contract Interaction (not all pages will need this)
 . name and address of the contract to call, what function to call, what arguments to pass, what data to expect back

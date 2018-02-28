@@ -6,12 +6,12 @@ File: src/pages/page-example-page.html
 Flow Chart: link to the wiki page with the flow chart
 
 ### Desktop
-.insert screen shot
+.insert screenshot
 
 .insert link to invision
 
 ### Mobile
-.insert screen shot
+.insert screenshot
 
 .insert link to invision
 
@@ -24,5 +24,8 @@ Flow Chart: link to the wiki page with the flow chart
 ### Page States (not all pages will need this)
 .If X then we are in Y state
 
-.insert screen shot
+.insert screenshot
+
+### Keyboard Commands (not all pages will need this)
+.keydown on X does Y
 

@@ -29,3 +29,17 @@ Flow Chart: link to the wiki page with the flow chart
 ### Keyboard Commands (not all pages will need this)
 .keydown on X does Y
 
+### Display components (not all pages will need this)
+. draw a box around each of the display components and name them
+
+### Data components (not all pages will need this)
+. describe the functionality of the data component 
+
+### API Calls (not all pages will need this)
+. link to the spec or detail what data will be sent and is expected back
+
+### Data Structure
+. write out the objects or arrays including expected naming
+
+### Contract Interaction
+. name and address of the contract to call, what function to call, what arguments to pass 

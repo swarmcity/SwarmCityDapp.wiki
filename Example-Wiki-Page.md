@@ -3,7 +3,7 @@ Path: /example-page/
 
 File: src/pages/page-example-page.html
 
-Flow Chart: <link to an image of the flow chart>
+Flow Chart: link to the wiki page with the flow chart
 
 ### Desktop
 .insert screen shot

@@ -38,8 +38,8 @@ Flow Chart: link to the wiki page with the flow chart
 ### API Calls (not all pages will need this)
 . link to the spec or detail what data will be sent and is expected back
 
-### Data Structure
+### Data Structure (not all pages will need this)
 . write out the objects or arrays including expected naming
 
-### Contract Interaction
+### Contract Interaction (not all pages will need this)
 . name and address of the contract to call, what function to call, what arguments to pass 
